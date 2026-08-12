@@ -1,0 +1,34 @@
+`timescale 1ns / 1ps
+
+module non_inverting_amplifier_tb;
+
+reg A;
+wire Y;
+
+// Instantiate the module
+non_inverting_amplifier uut (
+    .A(A),
+    .Y(Y)
+);
+
+initial
+begin
+    $display("Time\tInput\tOutput");
+    $monitor("%0dns\t%b\t%b", $time, A, Y);
+
+    A = 0;
+    #10;
+
+    A = 1;
+    #10;
+
+    A = 0;
+    #10;
+
+    A = 1;
+    #10;
+
+    $finish;
+end
+
+endmodule

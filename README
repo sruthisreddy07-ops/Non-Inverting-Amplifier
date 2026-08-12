@@ -1,0 +1,50 @@
+# Non-Inverting Amplifier (Digital Buffer) Using Verilog
+
+## Objective
+
+To implement a digital non-inverting amplifier (buffer) using Verilog HDL and verify its functionality through simulation.
+
+## Project Files
+
+- non_inverting_amplifier.v
+- non_inverting_amplifier_tb.v
+- simulation_output.txt
+- README.md
+
+## Description
+
+A non-inverting amplifier produces an output with the same logic state as the input.
+
+Output = Input
+
+## Truth Table
+
+| Input | Output |
+|-------|--------|
+| 0 | 0 |
+| 1 | 1 |
+
+## Simulation Steps
+
+### ModelSim
+
+vlib work
+vlog non_inverting_amplifier.v
+vlog non_inverting_amplifier_tb.v
+vsim non_inverting_amplifier_tb
+run -all
+
+### Vivado
+
+1. Create a new RTL project.
+2. Add `non_inverting_amplifier.v` as the design source.
+3. Add `non_inverting_amplifier_tb.v` as the simulation source.
+4. Run Behavioral Simulation.
+
+## Expected Result
+
+The output always follows the input.
+
+Input = 0 → Output = 0
+
+Input = 1 → Output = 1

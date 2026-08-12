@@ -1,0 +1,5 @@
+Time    Input   Output
+0ns       0       0
+10ns      1       1
+20ns      0       0
+30ns      1       1
